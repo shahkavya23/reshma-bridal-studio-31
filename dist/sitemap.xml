@@ -1,9 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shahkavya23.github.io/reshma-bridal-studio-31/</loc>
     <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-22.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-23.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-24.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-25.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-26.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-27.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-28.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-29.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-30.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-31.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-32.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shahkavya23.github.io/reshma-bridal-studio-31/assets/gallery-33.jpg</image:loc></image:image>
   </url>
 </urlset>
